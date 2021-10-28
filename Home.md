@@ -9,4 +9,4 @@
 
 ---
 
-Please use the navigation to the right to configure the Nudge Post-install script.
+**Please use the navigation to the right to configure the Nudge Post-install script.**
