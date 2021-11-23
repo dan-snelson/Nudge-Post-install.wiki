@@ -14,4 +14,4 @@ The full path to a standalone macOS installer for a major upgrade. Without this 
 ###### Notes
 1. When using [`userInterface : actionButtonPath`](/userInterface#actionbuttonpath---type-string-default-value-), you will lose the dynamic capability for updateDevice supporting minor / major upgrades, so it will be up to your separate tool to handle this logic.
 2. Requires a major macOS installer to be pre-cached and for the user to have local administrative rights
-3. Leverages `softwareupdate --fetch-full-installer`
+3. Leverages `softwareupdate --fetch-full-installer` to download the macOS standalone installer and requires the user to have local administrative rights
