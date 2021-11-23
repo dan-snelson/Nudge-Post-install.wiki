@@ -1,0 +1,15 @@
+#### `majorUpgradeAppPath` - Type: String, Default Value: "", Required: No
+**v1.1.2 and higher only**
+
+The full path to a standalone macOS installer for a major upgrade. Without this key, Nudge cannot enforce upgrades from macOS Big Sur to macOS Monterey (and other major upgrade permutations).
+
+##### Real-world Examples
+
+| No. | Desired<br/>Behavior | [`userInterface : actionButtonPath`](https://github.com/macadmins/nudge/wiki/userInterface#actionbuttonpath---type-string-default-value-) | [`optionalFeatures : attemptToFetchMajorUpgrade`](https://github.com/macadmins/nudge/wiki/optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no) | [`osVersionRequirements : majorUpgradeAppPath`](https://github.com/macadmins/nudge/wiki/osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no) |
+|---|---|---|---|---|
+| 1 | Execute custom [Munki Self Service](https://github.com/munki/munki/wiki/Munki-Links) or [Jamf Self Service](https://docs.jamf.com/10.30.0/jamf-pro/administrator-guide/Jamf_Self_Service_for_macOS_URL_Schemes.html) policy  | Munki:<br/>`"actionButtonPath": "munki://updates",`<br/><br/>Jamf Pro:<br/>`"actionButtonPath": "jamfselfservice://content?entity=policy&id=1&action=execute",` |   |   |
+| 2 |   |   |   |   |
+| 3 |   |   |   |   |
+
+###### Notes
+1. When using [`userInterface : actionButtonPath`](/userInterface#actionbuttonpath---type-string-default-value-), you will lose the dynamic capability for updateDevice supporting minor / major upgrades, so it will be up to your separate tool to handle this logic.
