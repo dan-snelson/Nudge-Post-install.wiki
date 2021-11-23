@@ -1,7 +1,7 @@
 #### `majorUpgradeAppPath` - Type: String, Default Value: "", Required: No
-**v1.1.2 and higher only**
+**v1.1.3 and higher only**
 
-The full path to a standalone macOS installer for a major upgrade. Without this key, Nudge cannot enforce upgrades from macOS Big Sur to macOS Monterey (and other major upgrade permutations).
+The full path to a standalone macOS installer for a major upgrade.
 
 ##### Real-world Examples
 
