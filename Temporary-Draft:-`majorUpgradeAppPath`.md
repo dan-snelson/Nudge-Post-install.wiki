@@ -13,7 +13,7 @@ The full path to a standalone macOS installer for a major upgrade. Without this 
 
 ###### Notes
 
-For [Mac computers with Apple silicon](https://support.apple.com/en-us/HT211814), the user must be a [Volume Owner](https://support.apple.com/guide/deployment/use-secure-and-bootstrap-tokens-dep24dbdcf9e/web#dep409564e88).
+For [Mac computers with Apple silicon](https://support.apple.com/en-us/HT211814), the user must be a [Volume Owner](https://support.apple.com/guide/deployment/use-secure-and-bootstrap-tokens-dep24dbdcf9e/web#dep409564e88). (See also: [Schedule an OS Update](https://developer.apple.com/documentation/devicemanagement/schedule_an_os_update))
 
 1. When using [`userInterface : actionButtonPath`](/userInterface#actionbuttonpath---type-string-default-value-), you will lose the dynamic capability for updateDevice supporting minor / major upgrades, so it will be up to your separate tool to handle this logic.
 2. Requires a major macOS installer to be pre-cached and for the user to have local administrative rights
